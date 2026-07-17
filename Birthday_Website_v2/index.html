@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Happy Birthday Didi</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff6fb5,#7b61ff);color:#fff;text-align:center}
+.hero{padding:50px 20px}
+h1{font-size:56px}
+.gallery{display:flex;justify-content:center;flex-wrap:wrap;gap:20px;padding:20px}
+.gallery img{width:250px;border-radius:18px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+button{padding:14px 28px;font-size:18px;border:none;border-radius:30px;cursor:pointer}
+#letter{display:none;background:#fff;color:#333;max-width:800px;margin:30px auto;padding:25px;border-radius:20px;text-align:left}
+</style></head><body>
+<div class='hero'>
+<h1>🎂 Happy Birthday Didi ❤️</h1>
+<p>Wishing you a wonderful year full of happiness and success.</p>
+<video controls style="width:90%;max-width:700px;border-radius:14px"><source src="song.mp4" type="video/mp4"></video>
+</div>
+<div class='gallery'>
+<img src='photo1.jpg'><img src='photo2.jpg'><img src='photo3.jpg'>
+</div>
+<button onclick="o()">🔒 Open Secret Letter</button>
+<div id='letter'><h2>💌 Dear Didi,</h2>
+<p><b>Happy Birthday! ❤️🎂</b><br><br>
+Today is your special day, and I just want to tell you how much you mean to me.<br><br>
+After all this time, I know there have been moments when I hurt you, argued with you, annoyed you, or made you upset. I'm truly sorry for every one of those moments.<br><br>
+But even after all that, <b>you never left my side.</b> You were always there whenever I needed you. You supported me, cared for me, and loved me even when I didn't deserve it.<br><br>
+<b>Thank you so, so much for always being with me. ❤️</b><br><br>
+I promise you that one day I'll show you my <b>real brother side</b>—a brother who will always protect you, support you, make you proud, and stand beside you no matter what happens.<br><br>
+I pray that God blesses you with endless happiness, good health, success, and every dream you've ever wished for.<br><br>
+Keep smiling, because your smile makes everyone around you happier.<br><br>
+<b>Happy Birthday, Didi! 🎉</b><br><br>
+Love you forever.<br><br>
+<b>— Your Little Brother, Vihaan ❤️</b></p></div>
+<script>
+function o(){
+let p=prompt("Enter Password");
+if(p==="VIHAAN BADMOS KI BADMOS BHEN")document.getElementById('letter').style.display='block';
+else if(p!==null)alert("Wrong Password");
+}
+</script></body></html>
